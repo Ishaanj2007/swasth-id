@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointments - Swasth ID</title>
+  <link rel="stylesheet" href="SID.css" />
+  <link rel="stylesheet" href="appointment.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">Swasth ID</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+    <nav class="nav-links" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="loginpage.html">Login</a>
+      <a href="regipage.html">Register</a>
+      <a href="appointment_pge.html" class="active">Appointments</a>
+      <a href="profilepage.html">Profile</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="appointments-wrapper">
+      <section class="form-section">
+        <h2>📅 Book an Appointment</h2>
+        <div id="aptAlert"></div>
+        <form id="bookAppointmentForm">
+          <div class="form-group">
+            <input type="text" id="patientName" placeholder="Your Full Name" required />
+          </div>
+          <div class="form-group">
+            <select id="doctorSelect" required>
+              <option value="">Select Doctor</option>
+              <option value="Dr. A. Kumar (Cardiology)">Dr. A. Kumar (Cardiology)</option>
+              <option value="Dr. R. Sharma (Dermatology)">Dr. R. Sharma (Dermatology)</option>
+              <option value="Dr. T. Mehta (General Physician)">Dr. T. Mehta (General Physician)</option>
+              <option value="Dr. S. Verma (Pediatrics)">Dr. S. Verma (Pediatrics)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <input type="date" id="aptDate" required />
+          </div>
+          <div class="form-group">
+            <input type="time" id="aptTime" required />
+          </div>
+          <div class="form-group">
+            <textarea id="reason" placeholder="Reason or Symptoms" rows="3"></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Book Appointment</button>
+        </form>
+      </section>
+
+      <section class="appointments-section">
+        <h2>📋 My Appointments</h2>
+        <div class="status-buttons">
+          <button class="filter-btn active-filter" data-filter="All">All</button>
+          <button class="filter-btn" data-filter="pending">Pending</button>
+          <button class="filter-btn" data-filter="confirmed">Confirmed</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+        <div class="appointments-table">
+          <table>
+            <thead>
+              <tr><th>Doctor</th><th>Date & Time</th><th>Status</th><th>Action</th></tr>
+            </thead>
+            <tbody id="appointmentsTableBody">
+              <tr><td colspan="4">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="tools-section">
+        <h2>🛠️ Healthcare Tools</h2>
+        <div class="tools-grid">
+          <div class="tool-card"><h3>Appointment History</h3><p>View past appointments</p><button>View History</button></div>
+          <div class="tool-card"><h3>Reminders</h3><p>Get SMS/Email alerts</p><label><input type="checkbox" /> Enable Reminders</label></div>
+          <div class="tool-card"><h3>Prescriptions</h3><p>Upload & view prescriptions</p><button>Upload</button><button>View</button></div>
+          <div class="tool-card"><h3>AI Symptom Checker</h3><p>Find the right doctor</p><button>Check Symptoms</button></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="mailto:contact.swasthid@gmail.com">Contact</a>
+    </div>
+    <div>&copy; 2025 Swasth ID | Making healthcare digital, secure & accessible.</div>
+  </footer>
+  <script src="SID.js"></script>
+</body>
+</html>

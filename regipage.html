@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - Swasth ID</title>
+  <link rel="stylesheet" href="SID.css" />
+  <link rel="stylesheet" href="regipage.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">Swasth ID</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+    <nav class="nav-links" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="loginpage.html">Login</a>
+      <a href="regipage.html" class="active">Register</a>
+      <a href="appointment_pge.html">Appointments</a>
+      <a href="profilepage.html">Profile</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>Create Your Swasth ID</h2>
+      <div id="regAlert"></div>
+      <div class="toggle-row">
+        <button type="button" class="toggle-btn active" id="btnUser" onclick="showForm('user')">User</button>
+        <button type="button" class="toggle-btn" id="btnDoctor" onclick="showForm('doctor')">Doctor</button>
+      </div>
+      
+      <form id="userForm">
+        <label for="aadhaar_user">Aadhaar Number *</label>
+        <input type="number" id="aadhaar_user" placeholder="Enter 12-digit Aadhaar" required />
+        <label for="swid_user">Swasth ID (Optional)</label>
+        <input type="text" id="swid_user" placeholder="Auto-generated if left empty" />
+        <label for="password_user">Password *</label>
+        <input type="password" id="password_user" placeholder="Min 4 characters" required />
+        <label for="password2_user">Confirm Password *</label>
+        <input type="password" id="password2_user" placeholder="Re-enter password" required />
+        <div class="placeholder-note">Aadhaar verification is a placeholder for now.</div>
+        <button type="submit" class="button">Register as User</button>
+      </form>
+      
+      <form id="doctorForm" style="display: none">
+        <label for="aadhaar_doctor">Aadhaar Number *</label>
+        <input type="number" id="aadhaar_doctor" placeholder="Enter 12-digit Aadhaar" required />
+        <label for="swid_doctor">Swasth ID (Optional)</label>
+        <input type="text" id="swid_doctor" placeholder="Auto-generated if left empty" />
+        <label for="registration">Medical Reg. No. *</label>
+        <input type="text" id="registration" placeholder="e.g., MCI/State Reg No." required />
+        <label for="specialization">Specialization *</label>
+        <input type="text" id="specialization" placeholder="e.g., Cardiology" required />
+        <label for="password_doctor">Password *</label>
+        <input type="password" id="password_doctor" placeholder="Min 4 characters" required />
+        <label for="password2_doctor">Confirm Password *</label>
+        <input type="password" id="password2_doctor" placeholder="Re-enter password" required />
+        <div class="placeholder-note">Verification will be integrated via DigiLocker in future.</div>
+        <button type="submit" class="button">Register as Doctor</button>
+      </form>
+      
+      <a class="switch-link" href="loginpage.html">Already have an account? Sign in</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="mailto:contact.swasthid@gmail.com">Contact</a>
+    </div>
+    <div>&copy; 2025 Swasth ID | Making healthcare digital, secure & accessible.</div>
+  </footer>
+  <script src="SID.js"></script>
+</body>
+</html>

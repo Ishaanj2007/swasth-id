@@ -1,0 +1,121 @@
+.container {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  background: var(--bg-form);
+  border-radius: 18px;
+  box-shadow: var(--box-shadow);
+  padding: 35px 30px;
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.toggle-btn {
+  flex: 1;
+  padding: 12px 0;
+  border-radius: 30px;
+  background: #f1f6fd;
+  border: none;
+  color: var(--primary-color);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggle-btn.active {
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  box-shadow: 0 5px 18px #b6d2fc73;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--input-bg);
+  margin-bottom: 18px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: var(--primary-color);
+  background: var(--input-focus-bg);
+  outline: none;
+}
+
+.placeholder-note {
+  background: #e8f1ff;
+  padding: 12px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(46, 134, 222, 0.4);
+}
+
+.switch-link {
+  text-align: center;
+  margin-top: 20px;
+  color: var(--primary-color);
+  font-size: 14px;
+  display: block;
+  text-decoration: none;
+}
+
+.switch-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 25px 20px;
+  }
+}

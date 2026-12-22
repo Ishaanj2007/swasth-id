@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Swasth ID</title>
+  <link rel="stylesheet" href="SID.css" />
+  <link rel="stylesheet" href="loginpage.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">Swasth ID</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+    <nav class="nav-links" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="loginpage.html" class="active">Login</a>
+      <a href="regipage.html">Register</a>
+      <a href="appointment_pge.html">Appointments</a>
+      <a href="profilepage.html">Profile</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>Login to Swasth ID</h2>
+      <div id="loginAlert"></div>
+      <form id="loginFormElement">
+        <label for="swid">Swasth ID / Aadhaar Number</label>
+        <input type="text" id="swid" name="swid" placeholder="Enter your Swasth ID or Aadhaar" required />
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required />
+        <button type="submit" class="button">Login</button>
+      </form>
+      <a class="switch-link" href="#">Forgot Password?</a>
+      <a class="switch-link" href="regipage.html">Don't have an account? Register</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms</a>
+      <a href="mailto:contact.swasthid@gmail.com">Contact</a>
+    </div>
+    <div>&copy; 2025 Swasth ID | Making healthcare digital, secure & accessible.</div>
+  </footer>
+  <script src="SID.js"></script>
+</body>
+</html>
