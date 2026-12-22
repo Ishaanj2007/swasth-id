@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Swasth ID lets you store and share your medical records securely using Aadhaar and DigiLocker." />
+  <meta name="description" content="Swasth ID is an academic frontend prototype exploring a unified digital healthcare identity concept. All data is simulated in the browser." />
   <title>Swasth ID - Home</title>
   <link rel="stylesheet" href="SID.css" />
   <link rel="stylesheet" href="main.css" />
@@ -23,34 +23,38 @@
     </nav>
   </header>
 
+  <div class="demo-banner" role="alert">
+    <strong>Academic Prototype / Demo Only:</strong> This site simulates registration, login, profiles, and appointments in your browser using <code>localStorage</code>. Do not enter real Aadhaar numbers, passwords, contact details, or medical information.
+  </div>
+
   <main>
     <section class="hero">
       <h1>Your Health, One ID Away</h1>
-      <p>Securely manage your health records with a unique Swasth ID accessible by you and your doctor, anytime, anywhere.</p>
+      <p>A frontend prototype exploring how patients and doctors could manage profile details and appointments with a single Swasth ID.</p>
       <div class="cta-section">
         <div class="cta-buttons">
-          <a href="regipage.html">Create Your Swasth ID</a>
-          <a href="regipage.html">Join as Verified Doctor</a>
+          <a href="regipage.html">Try Patient Registration</a>
+          <a href="regipage.html">Try Doctor Registration</a>
         </div>
-        <a class="switch-link" href="loginpage.html">Already have an account? Sign in</a>
+        <a class="switch-link" href="loginpage.html">Already registered in this demo? Sign in</a>
       </div>
     </section>
 
     <section class="section">
       <h3>Why Choose Swasth ID?</h3>
       <div class="features-grid">
-        <div class="feature"><h4>Secure Cloud Storage</h4><p>Your health data is encrypted and safely stored.</p></div>
-        <div class="feature"><h4>Doctor Friendly</h4><p>Doctors can instantly pull patient data using ID access.</p></div>
-        <div class="feature"><h4>100% Portable</h4><p>Accessible from mobile or web, anytime you need it.</p></div>
+        <div class="feature"><h4>Unified Concept</h4><p>Explores keeping profile details and appointment history organized in one place. Cloud encryption is planned future scope, not implemented in this demo.</p></div>
+        <div class="feature"><h4>Doctor Friendly</h4><p>Designed around a shared ID workflow for patients and doctors. Doctor verification is not implemented in this prototype.</p></div>
+        <div class="feature"><h4>Responsive Frontend</h4><p>Accessible from mobile or web browsers as a static prototype powered by client-side <code>localStorage</code>.</p></div>
       </div>
     </section>
 
     <section class="section">
-      <h3>How It Works</h3>
+      <h3>How It Works (Concept)</h3>
       <div class="features-grid">
-        <div class="feature"><h4>1. Register</h4><p>Create your unique Swasth ID linked with Aadhaar.</p></div>
-        <div class="feature"><h4>2. Upload Documents</h4><p>Securely upload past and present medical reports.</p></div>
-        <div class="feature"><h4>3. Share with Doctors</h4><p>Give doctors instant access with your ID for faster diagnosis.</p></div>
+        <div class="feature"><h4>1. Register</h4><p>Try the simulated registration flow to generate a demo Swasth ID (real Aadhaar verification is not implemented).</p></div>
+        <div class="feature"><h4>2. Manage Profile &amp; Appointments</h4><p>Explore basic profile fields and simulated appointment booking stored locally in your browser.</p></div>
+        <div class="feature"><h4>3. Future Record Sharing</h4><p>Real medical report uploads, DigiLocker integration, and secure doctor sharing are planned ideas for future development.</p></div>
       </div>
     </section>
 
@@ -69,7 +73,7 @@
       <a href="#">Terms</a>
       <a href="mailto:contact.swasthid@gmail.com">Contact</a>
     </div>
-    <div>&copy; 2025 Swasth ID | Making healthcare digital, secure & accessible.</div>
+    <div>&copy; 2025 Swasth ID | Academic frontend prototype &mdash; not a live healthcare service.</div>
   </footer>
   <script src="SID.js"></script>
 </body>
