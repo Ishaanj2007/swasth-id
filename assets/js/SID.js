@@ -66,7 +66,7 @@ function setCurrentUser(user) {
 
 function logout() {
   localStorage.removeItem(STORAGE_KEYS.CURRENT_USER);
-  window.location.href = 'index.html';
+  window.location.href = (window.location.pathname.includes('/pages/') ? '../' : '') + 'index.html';
 }
 
 function updateActiveNav(currentPage) {
@@ -149,7 +149,7 @@ function handleUserRegistration(event) {
   
   showAlert('regAlert', 'Registration successful! Redirecting to login...', 'success');
   setTimeout(() => {
-    window.location.href = 'loginpage.html';
+    window.location.href = (window.location.pathname.includes('/pages/') ? '' : 'pages/') + 'loginpage.html';
   }, 1500);
 }
 
@@ -199,7 +199,7 @@ function handleDoctorRegistration(event) {
   
   showAlert('regAlert', 'Doctor registration successful! Redirecting to login...', 'success');
   setTimeout(() => {
-    window.location.href = 'loginpage.html';
+    window.location.href = (window.location.pathname.includes('/pages/') ? '' : 'pages/') + 'loginpage.html';
   }, 1500);
 }
 
@@ -225,7 +225,7 @@ function handleLogin(event) {
   setCurrentUser({ swasthId: user.swasthId, role: user.role });
   showAlert('loginAlert', 'Login successful! Redirecting...', 'success');
   setTimeout(() => {
-    window.location.href = 'profilepage.html';
+    window.location.href = (window.location.pathname.includes('/pages/') ? '' : 'pages/') + 'profilepage.html';
   }, 1000);
 }
 
@@ -233,7 +233,7 @@ function handleLogin(event) {
 function loadProfileData() {
   const currentUser = getCurrentUser();
   if (!currentUser) {
-    window.location.href = 'loginpage.html';
+    window.location.href = (window.location.pathname.includes('/pages/') ? '' : 'pages/') + 'loginpage.html';
     return;
   }
 
@@ -291,7 +291,7 @@ function handleProfileUpdate(event) {
 function loadAppointments() {
   const currentUser = getCurrentUser();
   if (!currentUser) {
-    window.location.href = 'loginpage.html';
+    window.location.href = (window.location.pathname.includes('/pages/') ? '' : 'pages/') + 'loginpage.html';
     return;
   }
   
@@ -344,7 +344,7 @@ function handleBookAppointment(event) {
   const currentUser = getCurrentUser();
   if (!currentUser) {
     alert('Please login first');
-    window.location.href = 'loginpage.html';
+    window.location.href = (window.location.pathname.includes('/pages/') ? '' : 'pages/') + 'loginpage.html';
     return;
   }
   

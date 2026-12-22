@@ -44,7 +44,7 @@ This is a static frontend project with no build step or package dependencies.
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/swasth-id.git
+   git clone https://github.com/Ishaanj2007/swasth-id.git
    cd swasth-id
    ```
 2. Open `index.html` in your browser.
@@ -63,22 +63,27 @@ Then visit `http://localhost:5500`.
 
 ```text
 swasth-id/
-├── index.html              # Landing page
-├── loginpage.html          # Login page (simulated)
-├── regipage.html           # Registration page (patient & doctor)
-├── profilepage.html        # User profile page
-├── appointment_pge.html    # Appointment booking & history
-├── SID.js                  # Shared application logic & localStorage state
-├── SID.css                 # Shared styles
-├── main.css                # Landing page styles
-├── loginpage.css           # Login page styles
-├── regipage.css            # Registration page styles
-├── profilepage.css         # Profile page styles
-├── appointment.css         # Appointment page styles
+├── index.html                  # Landing page (root for GitHub Pages)
+├── pages/
+│   ├── loginpage.html          # Login page (simulated)
+│   ├── regipage.html           # Registration page (patient & doctor)
+│   ├── profilepage.html        # User profile page
+│   └── appointment_pge.html    # Appointment booking & history
+├── assets/
+│   ├── css/
+│   │   ├── SID.css             # Shared styles
+│   │   ├── main.css            # Landing page styles
+│   │   ├── loginpage.css       # Login page styles
+│   │   ├── regipage.css        # Registration page styles
+│   │   ├── profilepage.css     # Profile page styles
+│   │   └── appointment.css     # Appointment page styles
+│   └── js/
+│       └── SID.js              # Shared application logic & localStorage state
+├── docs/
+│   ├── Project-Synopsis.docx
+│   └── RESEARCH-DATA-NOTE.md
 ├── .gitignore
-└── docs/
-    ├── Project-Synopsis.docx
-    └── RESEARCH-DATA-NOTE.md
+└── README.md
 ```
 
 ---
